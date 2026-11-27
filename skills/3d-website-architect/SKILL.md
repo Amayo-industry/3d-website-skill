@@ -1,31 +1,11 @@
 ---
 name: 3d-website-architect
 description: >
-  Expert skill for designing, building, and deploying modern premium websites with advanced animations
-  and 3D interactive experiences using Three.js, React Three Fiber, GSAP, and Framer Motion. Use this
-  skill whenever the user wants to build a website with 3D elements, create an immersive web experience,
-  add interactive 3D graphics to a page, build a premium landing page with cinematic visuals, design a
-  modern startup website with animations, create WebGL or Three.js scenes, build a product showcase with
-  3D models, or produce any kind of visually impressive, award-winning web interface. Also trigger when
-  the user says things like "make it look like Awwwards", "add 3D to my site", "build an interactive
-  landing page", "create an immersive experience", "premium website with animations", "modern startup
-  page", "hero with particles or globe", "floating 3D elements", or mentions anything related to
-  Three.js, React Three Fiber, WebGL, GSAP timelines, scroll-driven animations, particle systems,
-  3D product visualization, or cinematic web design — even if they don't explicitly say "3D" or
-  "animation".
-version: "1.0.0"
-author: deveshpunjabi
-tags:
-  - 3d
-  - threejs
-  - react-three-fiber
-  - webgl
-  - animation
-  - gsap
-  - framer-motion
-  - frontend
-  - immersive
-  - interactive
+  Build React websites with purposeful Three.js or React Three Fiber scenes,
+  animated objects, and motion using Framer Motion or GSAP. Use when adding
+  interactive 3D to an existing site. Preserve the project's framework, copy,
+  brand colors, responsive layout, accessibility, and reduced-motion settings.
+  Lazy-load 3D and provide a lightweight fallback.
 ---
 
 # 3D Website Architect
